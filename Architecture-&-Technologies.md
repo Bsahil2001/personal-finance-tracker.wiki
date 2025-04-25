@@ -1,4 +1,4 @@
-# 🛠 Architecture & Technologies
+# Architecture & Technologies
 
 **Tech Stack**  
 - Backend: Python (Flask)  
