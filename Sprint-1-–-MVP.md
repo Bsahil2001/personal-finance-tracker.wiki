@@ -1,4 +1,4 @@
-# Sprint 1 – MVP
+## Sprint 1 – MVP
 
 **Duration:** March 25 – March 31, 2025  
 **Sprint Goal:** 
