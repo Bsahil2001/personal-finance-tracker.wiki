@@ -1678,7 +1678,7 @@ table.MsoTable15Plain1OddRow
 	mso-tstyle-shading:#F2F2F2;
 	mso-tstyle-shading-themecolor:background1;
 	mso-tstyle-shading-themeshade:242;}
-</style>
+
 <![endif]-->
 </head>
 
