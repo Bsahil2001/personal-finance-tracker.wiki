@@ -854,6 +854,10 @@ US10 | As a   user, I want my data stored securely using a database | 3 | V3 | H
 
 
 
+## **Acceptance Criteria**
+Each story includes specific, testable acceptance criteria based on the user experience demonstrated in the table:
+
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
