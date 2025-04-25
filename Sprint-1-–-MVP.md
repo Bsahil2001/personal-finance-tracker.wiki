@@ -6,7 +6,7 @@ Build a functional MVP of SmartBudget where users can add income/expense transac
 
 ---
 
-## 🔍 Objectives
+##  Objectives
 - Create a form for adding transactions (Frontend)
 - Design and implement backend API using Flask (POST and GET)
 - Display transactions dynamically in the frontend
@@ -17,7 +17,7 @@ Build a functional MVP of SmartBudget where users can add income/expense transac
 
 ---
 
-## 📋 Task Breakdown
+##  Task Breakdown
 
 | Task | Assignee | Notes |
 |------|----------|-------|
@@ -30,7 +30,7 @@ Build a functional MVP of SmartBudget where users can add income/expense transac
 
 ---
 
-## ✅ Definition of Ready (DoR)
+##  Definition of Ready (DoR)
 - User stories written and pointed
 - Dependencies discussed
 - JSON schema designed
@@ -39,7 +39,7 @@ Build a functional MVP of SmartBudget where users can add income/expense transac
 
 ---
 
-## ✅ Definition of Done (DoD)
+##  Definition of Done (DoD)
 - User can submit a transaction via form
 - Data gets stored in `transactions.json`
 - Transactions appear in list below the form
