@@ -824,7 +824,7 @@ table.MsoTable15Plain1OddRow
 	mso-tstyle-shading:#F2F2F2;
 	mso-tstyle-shading-themecolor:background1;
 	mso-tstyle-shading-themeshade:242;}
-</style>
+
 <![endif]-->
 </head>
 
@@ -1572,7 +1572,7 @@ href="file:///C:/Users/DAXPAT~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 
  /* Style Definitions */
