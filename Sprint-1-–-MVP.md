@@ -2,7 +2,7 @@
 
 **Duration:** March 25 – March 31, 2025  
 **Sprint Goal:** 
-Build a functional MVP of SmartBudget where users can add income/expense transactions and view them in real-time. Data will be stored using a local JSON file.
+Build a functional MVP of Personal Financial Tracker where users can add income/expense transactions and view them in real-time. Data will be stored using a local JSON file.
 
 ---
 
