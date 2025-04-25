@@ -1,1 +1,19 @@
-Welcome to the personal-finance-tracker wiki!
+#  Personal Finance Tracker Wiki
+
+Welcome to the project wiki for **Personal Finance Tracker**, developed using Agile Scrum methodology, XP practices, and DevOps tools.
+
+##  Project Overview
+- Built over 3 Agile Sprints
+- Used Flask, SQLite, HTML/CSS/JS, Docker, GitHub Actions
+- Focused on team collaboration, TDD, and CI/CD integration
+
+##  Wiki Contents
+- [ Sprint 1 – MVP](Sprint_1.md)
+- [ Sprint 2 – UI & Features](Sprint_2.md)
+- [ Sprint 3 – Auth & DevOps](Sprint_3.md)
+- [ User Stories & Acceptance Criteria](User_Stories.md)
+- [ Architecture & Technologies](Architecture.md)
+- [ Testing Strategy](Testing.md)
+- [ Deployment & DevOps Setup](Deployment.md)
+- [ Team Contributions](Team.md)
+- [ Retrospectives](Retrospectives.md)
