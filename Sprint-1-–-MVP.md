@@ -1,29 +1,48 @@
-# Sprint 1 – MVP
+#  Sprint 1 – MVP
 
-** Duration:** March 25 – March 31, 2025  
-** Sprint Goal:** Deliver a working MVP where users can add income/expense transactions, store them locally, and view real-time balance calculations using JSON storage.
+**Duration:** March 25 – March 31, 2025  
+**Sprint Goal:** 
+Build a functional MVP of SmartBudget where users can add income/expense transactions and view them in real-time. Data will be stored using a local JSON file.
 
-##  Objectives
-- Build the transaction form in the UI (HTML, JS)
-- Create Flask backend APIs for POST and GET requests
-- Validate fields and return clean JSON
-- Display transaction history in a table
-- Calculate income, expense, and balance totals
-- Begin testing backend APIs with Postman and PyTest
+---
 
-##  Tasks
-- [Frontend] Add transaction form – Assigned to Daxkumar  
-- [Backend] Create API endpoints – Assigned to Sahil  
-- [QA] API testing – Assigned to Nishit  
-- [Scrum] Sprint planning & retrospective – Assigned to Manjeet
+## 🔍 Objectives
+- Create a form for adding transactions (Frontend)
+- Design and implement backend API using Flask (POST and GET)
+- Display transactions dynamically in the frontend
+- Calculate total income, expenses, and balance in real-time
+- Validate inputs and show meaningful error messages
+- Set up and test API using Postman
+- Begin unit testing using PyTest
 
-##  Definition of Ready (DoR)
-- All stories defined and sized
-- Team understood technical scope
-- Required tools (Flask/Postman) set up
+---
 
-##  Definition of Done (DoD)
-- Code tested using Postman and PyTest
-- Form sends data to backend and reflects on UI
-- JSON file stores transactions correctly
-- Retrospective completed and notes submitted
+## 📋 Task Breakdown
+
+| Task | Assignee | Notes |
+|------|----------|-------|
+| Build transaction form | Daxkumar Patel | Use HTML, CSS, JS |
+| Create Flask API | Sahil Bhatia | POST and GET support |
+| Display transaction table | Daxkumar Patel | Connected via JS Fetch |
+| Test API with Postman | Nishit Rathod | Validate response and edge cases |
+| Write basic PyTest cases | Nishit Rathod | For backend route testing |
+| Sprint retrospective | Manjeet Singh | Facilitate feedback discussion |
+
+---
+
+## ✅ Definition of Ready (DoR)
+- User stories written and pointed
+- Dependencies discussed
+- JSON schema designed
+- Local Flask setup validated
+- Postman test cases outlined
+
+---
+
+## ✅ Definition of Done (DoD)
+- User can submit a transaction via form
+- Data gets stored in `transactions.json`
+- Transactions appear in list below the form
+- Total income/expense shown in colored boxes
+- Backend passes all defined PyTest cases
+- Team retrospective completed and documented
