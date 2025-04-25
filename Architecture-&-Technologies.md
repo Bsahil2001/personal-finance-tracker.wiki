@@ -6,7 +6,7 @@
 - Database: SQLite (final version), JSON (initial)  
 - Charts: Chart.js  
 - Authentication: Flask-Login  
-- DevOps: GitHub Actions, Docker, Vercel (frontend), Heroku (backend)
+- DevOps: GitHub Actions, Docker, Vercel (frontend)
 
 **Architecture Flow**  
 1. User interacts via browser (form inputs)
