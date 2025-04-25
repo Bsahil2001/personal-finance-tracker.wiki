@@ -1,4 +1,4 @@
-#  Personal Finance Tracker Wiki
+#  Personal Finance Tracker
 
 Welcome to the project wiki for the Agile-based development of Personal Finance Tracker web application, designed to help users track income, expenses, and savings efficiently. Our objective was to develop the app in three progressive versions using Agile methodologies, particularly Scrum and Extreme Programming (XP) practices.
 
