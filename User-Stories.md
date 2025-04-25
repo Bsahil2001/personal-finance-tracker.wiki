@@ -1494,7 +1494,7 @@ href="file:///C:/Users/DAXPAT~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -1574,7 +1574,7 @@ div.WordSection1
 -->
 </style>
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
